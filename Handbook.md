@@ -61,7 +61,7 @@ It supports the definitions such as:
     - **keepAllLinks** A value indicates whether or not keep all the links, especially the useless anchors such as pagination, print, email and so on, `false` by default.
     - **forceDecode** A value indicates whether or not decode the full text/html by (https://github.com/fb55/entities)[entities], `false` by default.
     - **minRelatedDensity** A number (`0~1`) indicates whether or not the specified `node` ([related articles](https://github.com/Tjatse/node-readability/blob/master/test/related.js)) should be removed automatic (`0.8` by default), works when `forceRemoveRelated: true`.
-    - **forceRemoveRelated** A value indicates whether or not the related [related articles](https://github.com/Tjatse/node-readability/blob/master/test/related.js) should be removed.
+    - **forceRemoveRelated** A value indicates whether or not the related [related articles](https://github.com/Tjatse/node-readability/blob/master/test/related.js) should be removed, `false` by default.
     - **dom** Will return the whole cheerio dom (proceeded) when this property is set to `true`, `false` by default, try to use `art.dom` to get the dom object in callback function (uses the `$_` to get the original).
     - **damping** The damping to calculate score of parent node, `1/2` by default. e.g.: the score of current document node is `20`, the score of parent will be `20 * damping`.
     - **scoreRule** Customize the score rules of each node, one arguments will be passed into the callback function, [read more](#score_rule).
